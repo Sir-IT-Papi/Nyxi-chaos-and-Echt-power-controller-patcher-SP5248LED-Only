@@ -1,0 +1,40 @@
+# address name [f=function]
+0x10000000 reset_vector f
+0x1001A16E main_init f
+0x1001B046 ota_update_receiver f
+0x10019D4E settings_save f
+0x10019CF6 settings_read f
+0x100114CC keylinker_ble_command f
+0x1004997E keylinker_encode f
+0x10049A36 keylinker_decode f
+0x10015B7E turbo_assign_tick f
+0x100139DA turbo_restore_at_boot f
+0x1004A882 turbo_bits_decode f
+0x1003B2A8 bt_set_sniff_params f
+0x1003B296 bt_set_link_policy f
+0x10013A6E factory_reset f
+0x1003D4FC keylinker_notify f
+0x80CA2 rom_usb_loader f
+0x8007C rom_clock_init f
+0x80064 rom_chip_key f
+0x84000 rom_xip_off f
+0x8402C rom_xip_on f
+0x84040 rom_memset f
+0x84044 rom_memcpy f
+0x816FE rom_flash_read f
+0x112DE g_turbo_held_flags
+0x112EC g_buttons
+0x112B8 g_buttons_remapped
+0x112B4 g_mode
+0x113B2 g_battery_level
+0x1135D g_link_state
+0x11239 g_pair_state
+0x11204 g_turbo_table
+0x11050 g_autoturbo_table
+0x10FE8 g_turbo_active
+0x11644 g_bt_sniff_cfg
+0x1004B842 hid_desc_xbox
+0x1004BAE7 hid_desc_switch
+0x1004BCF8 hid_desc_generic
+0x1000E56C usb_hid_desc
+0x1004B59C gatt_db
