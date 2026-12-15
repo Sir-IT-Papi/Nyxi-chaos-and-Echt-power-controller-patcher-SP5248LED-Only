@@ -1,5 +1,8 @@
 # NYXI Chaos Tool
 
+Remember this is only for SP5248LED 
+Proceed with caution I will not be responsible for whatever happens to your controller.
+
 Unofficial tool for the **NYXI Chaos** (SP5248LED) and **ECHTPower Wireless Pro** controllers.
 It builds a customised firmware update from the official ECHTPower updater that you download
 yourself, then flashes it.
@@ -7,6 +10,7 @@ yourself, then flashes it.
 > Status: early test version (0.3). The firmware changes were tested in an emulator and the
 > packages pass every integrity check. Flashing from Linux uses the same updater code that has
 > been used on a real Chaos. The Windows path and the AppImage have not been tested yet.
+> Version 1.9 has been tested, and a windows build has been used to flash a controller.
 
 ## What you can change
 
