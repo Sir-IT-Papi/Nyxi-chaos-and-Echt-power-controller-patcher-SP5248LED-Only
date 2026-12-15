@@ -181,6 +181,7 @@ previews; the tests run the real firmware code in an emulator and check every by
 
 Download the ECHTPower Wireless Pro Controller firmware updater (version 1.05) from ECHTPower.
 The tool checks that it is exactly that build, unmodified, before it changes anything.
+Found the old driver here: https://www.touslesdrivers.com/index.php?v_page=23&v_code=80450&v_langue=en
 
 ## Run it
 
